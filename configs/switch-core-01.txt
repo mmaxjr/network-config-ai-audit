@@ -1,0 +1,16 @@
+! Exemplo de config Cisco IOS para teste do config_audit.py
+hostname switch-core-01
+!
+enable password cisco123
+!
+ntp server 200.160.7.186
+!
+snmp-server community public RO
+!
+line vty 0 4
+ transport input telnet
+!
+interface Vlan1
+ ip address 192.168.1.1 255.255.255.0
+!
+end

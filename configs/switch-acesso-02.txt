@@ -1,0 +1,20 @@
+! Exemplo de config Cisco IOS para teste do config_audit.py
+hostname switch-acesso-02
+!
+enable secret $1$mERr$hx5rVt7rPNoS4wqbXKX7m0
+!
+ntp server 129.6.15.28
+!
+snmp-server community S3cr3tCommunity RO
+!
+aaa new-model
+!
+logging host 10.0.0.50
+!
+line vty 0 4
+ transport input ssh
+!
+interface Vlan10
+ ip address 192.168.10.1 255.255.255.0
+!
+end
